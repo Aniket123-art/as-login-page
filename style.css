@@ -1,0 +1,112 @@
+/* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    } 
+
+    
+/* ...existing code... *
+/* ...existing code... */
+
+body {
+  min-height: 100vh;
+  margin: 0;
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ...existing code... */
+/* ...existing code... */
+
+    .login-container {
+      background: #fe7f0f49;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0px 6px 15px rgb(46, 6, 23);
+      width: 350px;
+    }
+
+    .login-container h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: #333;
+    }
+
+    .login-container label {
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    .login-container input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 1rem;
+      box-shadow: #160101fb 0px 4px 10px;
+      border: 1px solid #d1fe1d;
+      border-radius: 8px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .login-container input:focus {
+      border-color: #4facfe;
+      box-shadow: 0 0 5px #4facfe;
+    }
+
+    .login-container button {
+      width: 100%;
+      padding: 10px;
+      background: #554ffef0;
+      box-shadow: 0px 4px 10px rgb(13, 0, 2);
+      color: #01010b;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .login-container button:hover {
+      background: #4ab0cc;
+    }
+
+    .login-container .extra-links {
+      text-align: center;
+      margin-top: 1rem;
+      font-size: 14px;
+    }
+
+    .login-container .extra-links a {
+      color: #121112;
+      text-decoration: none;
+    }
+
+    .login-container .extra-links a:hover {
+      text-decoration: underline;
+    }
+/* ...existing code... */
+
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  min-width: 100vw;
+  min-height: 100vh;
+  width: auto;
+  height: auto;
+  z-index: -1;
+  object-fit: cover;
+  opacity: 0.6; /* adjust for effect */
+  background: #000;
+}
+
+/* ...existing code... */
